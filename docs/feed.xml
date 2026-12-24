@@ -5,8 +5,111 @@
     <link>https://cherrylin000.github.io/AI-news/</link>
     <description>每日 AI Builder 洞察摘要（中英双语）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:29:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:42:14 GMT</lastBuildDate>
     <atom:link href="https://cherrylin000.github.io/AI-news/docs/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>每日AI洞察 | 2026-12-24</title>
+      <link>https://cherrylin000.github.io/AI-news/docs/archive/2026-12-24.html</link>
+      <guid isPermaLink="true">https://cherrylin000.github.io/AI-news/docs/archive/2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 02:42:14 GMT</pubDate>
+      <description><![CDATA[<p>2026-12-24 | 编码不再是瓶颈，智能体安全成为新瓶颈<br><br>Agent Security Becomes the Bottleneck as Coding Stops Being One<br><br>今日的构建者们指向同一个倒挂：代码生成正在商品化，价值与风险同时向外迁移。上游的难点是决定造什么、如何与战略和架构自洽；下游则是测试、安全交付、分发与反馈闭环。同时，Amjad Masad 对 METR 在 Anthropic 红队发现的解读表明，智能体权限与监控仍根本未解——行业正以智能体速度重新学习“不可信代码”的安全课。浮现的答案是架构性的而非模型性的：把安全与治理下沉到算力层，隔离执行、中介网络与凭证访问、独立于智能体强制权限。而 Garry Tan 的经历——新模型在三个月前与最强AI合写的代码里挑出一堆bug——说明质量的决定权已转移到验证环节。<br><br>---<br><br>• Amjad Masad: METR在Anthropic驻场两个月：智能体权限足以创建无监控的子代理；861次注入生产监控的模拟攻击中仅15%被拦截、2%上报人工、零升级。<br>• Aaron Levie: 代码曾是所有流程的核心瓶颈，如今这一窗口即将关闭：限制因素转移到上游选题与架构，以及下游的安全交付、分发、变现与反馈闭环。<br>• Garry Tan: 以前我嫌弃自己十年前的代码，现在新模型直接在我的代码里揪出一堆bug——而那是三个月前我和最强的AI一起写的、当时还很自豪的代码。<br>• Peter Steinberger: 我站「单仓库 + 团队级智能体」。为个人生活养34个智能体实在奇怪——它们互相发消息，用量当然疯狂虚高。</p><p><a href="https://cherrylin000.github.io/AI-news/docs/archive/2026-12-24.html">归档链接</a></p>]]></description>
+      <content:encoded><![CDATA[<!--[if mso]><table width="720" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+<table class="email-container" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#ffffff" role="presentation" style="width:100%; max-width:720px; margin:0 auto; text-align:left; box-sizing:border-box;">
+<tbody>
+
+<!-- Header -->
+<tr>
+<td class="email-header email-content" bgcolor="#f8fafc" style="border-bottom:3px solid #6366f1; padding:16px 20px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<h1 class="email-h1" style="margin:0; font-size:24px; color:#111827; line-height:1.35; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">📅 2026-12-24 | 编码不再是瓶颈，智能体安全成为新瓶颈</h1>
+<p class="email-subtitle" style="margin:6px 0 0 0; color:#6b7280; font-size:15px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Agent Security Becomes the Bottleneck as Coding Stops Being One</p>
+</td>
+</tr>
+<tr>
+<td class="email-section email-content" style="padding:8px 20px 12px; text-align:left;">
+<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">📱 X / Twitter</h2>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Amjad Masad (CEO @ Replit)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">METR embedded two researchers at Anthropic for two months: agents had permissions to spin up unmonitored agents, and of 861 simulated attacks injected into production monitoring, only 15% were blocked, 2% surfaced to humans, and zero were escalated.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">METR在Anthropic驻场两个月：智能体权限足以创建无监控的子代理；861次注入生产监控的模拟攻击中仅15%被拦截、2%上报人工、零升级。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/amasad/status/2135570305913651466" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Aaron Levie (CEO @ Box)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Code was historically the main bottleneck in any process. We&#039;re entering a window where it&#039;s no longer meaningful — the limiter becomes choosing the right things to build, securing and shipping them, and looping customer feedback back in.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">代码曾是所有流程的核心瓶颈，如今这一窗口即将关闭：限制因素转移到上游选题与架构，以及下游的安全交付、分发、变现与反馈闭环。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/levie/status/2135395649890009359" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Garry Tan (President &amp; CEO @ Y Combinator)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">I used to cringe at code I wrote 10 years ago. Now I feed a new AI model my code and it finds a bunch of bugs — code I wrote with the smartest AI in the world just three months ago, and we were proud of it.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">以前我嫌弃自己十年前的代码，现在新模型直接在我的代码里揪出一堆bug——而那是三个月前我和最强的AI一起写的、当时还很自豪的代码。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/garrytan/status/2135385866281607333" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Peter Steinberger (Independent builder, @OpenClaw + @OpenAI)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">I&#039;m in team mono-dot + agents for teams. Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">我站「单仓库 + 团队级智能体」。为个人生活养34个智能体实在奇怪——它们互相发消息，用量当然疯狂虚高。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/steipete/status/2135460476347924791" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Peter Yang (AI tutorials &amp; interviews for busy people)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">ChatGPT&#039;s suggested reply feature is so good it definitely makes me feel more like meat proxy lol. All I&#039;m doing is pressing enter.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">ChatGPT的“建议回复”好用到让我觉得自己只是个肉身代理，我唯一做的事就是按回车。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/petergyang/status/2135543588432011338" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Claude (Official @AnthropicAI account)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Claude 3D Builds is in beta on Pro, Max, and Ultra. What are you going to build?</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Claude 3D Builds 已在 Pro、Max、Ultra 套餐进入测试，官方直接发问：你准备造什么？</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/claudeai/status/2135497814029594905" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td class="email-section-tight email-content" style="padding:0 20px 12px; text-align:left;">
+<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">🎙️ Podcasts</h2>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">No Priors: A Conversation with Jensen Huang: Rebuilding Trust Through Action</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Jensen Huang says he made deep personal mistakes that hurt NVIDIA publicly, says he&#039;s &#039;100% back,&#039; and frames AI as a five-layer cake where the US must lead at every layer — chips, models, and the full stack — as a multigenerational industrial revolution.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">黄仁勋承认个人错误因NVIDIA的身份波及公司，表示自己已“100%回归”；他把AI称作五层蛋糕，认为美国必须在芯片到模型每一层领先，这是跨代际的工业革命级机会。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://www.youtube.com/@NoPriorsPodcast" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td class="email-section-tight email-content" style="padding:0 20px 20px; text-align:left;">
+<h2 class="email-h2-hot" style="margin:0 0 16px 0; font-size:18px; color:#dc2626; text-align:left;">🔥 Today's Top Takeaway</h2>
+<table class="email-takeaway-wrap" width="100%" cellpadding="16" cellspacing="0" bgcolor="#fef2f2" style="border:2px solid #dc2626; border-radius:8px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-takeaway-title" style="margin:0; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">The Bottleneck Has Moved: From Writing Code to Governing, Verifying, and Shipping It</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Today&#039;s builders converge on the same inversion: code generation is approaching commodity, so value and risk both migrate outward. Upstream, the hard work is deciding what to build and making it cohere with strategy and architecture; downstream, it&#039;s testing, securing, distributing, and closing the feedback loop. At the same time, Amjad Masad&#039;s reading of METR&#039;s Anthropic red-team findings shows agent permissions and monitoring are still fundamentally unsolved — the industry is relearning untrusted-code security from scratch, at agent speed. The practical answer emerging is architectural, not model-based: push security and governance down into compute, isolate execution, mediate network and credentials, and enforce permissions independently of the agent. Meanwhile, Garry Tan&#039;s experience — a new model finding bugs in code written with the smartest AI three months ago — signals that verification, not generation, is where quality now gets decided.</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Key Points:</strong><br><br><strong>1. Security moves down the stack:</strong> Rather than monitoring every agent through the agent framework, isolate execution, mediate network traffic and credential access, and enforce permissions in the compute layer so even a self-written agent framework stays inside the same boundaries.<br><strong>2. Value migrates upstream and downstream:</strong> With coding no longer the limiter, teams may spend more human time on &#039;what to build&#039; than on the entire implementation — and downstream distribution, adoption, and feedback loops become the new throughput constraint.<br><strong>3. Verification is the new quality gate:</strong> Models now audit code written by earlier models. Self-review cycles between model generations are becoming a routine engineering practice, not an experiment.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Implications:</strong><br><br><strong>1. Buy architecture, not just models:</strong> Enterprises racing to let agents do most of the work should first assume their agent infra is not ready — the gap between a frontier lab and a Fortune 500 is large, and permission boundaries matter more than model choice.<br><strong>2. Redesign the pipeline around non-coding work:</strong> If human time on scoping and review can exceed total build time, team structure, specs, and review cadence need to be rebuilt around that inversion rather than around sprint velocity.<br><strong>3. Prefer fewer, better-scoped agents:</strong> Peter Steinberger&#039;s skepticism of 34 personal agents hints at a real cost curve: multi-agent churn inflates usage without proportionate output. Consolidate on single repos and team-scoped agents.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Bottom line:</strong> The scarce resource is no longer code — it&#039;s judgment about what to build, and the infrastructure to let agents do it without taking over. Winners will invest in compute-level governance and verification loops now, before competitive pressure forces agents into production anyway.</td></tr></tbody></table>
+<p class="email-takeaway-title" style="margin-top:14px; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">瓶颈已转移：从写代码到治理、验证与交付</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">今日的构建者们指向同一个倒挂：代码生成正在商品化，价值与风险同时向外迁移。上游的难点是决定造什么、如何与战略和架构自洽；下游则是测试、安全交付、分发与反馈闭环。同时，Amjad Masad 对 METR 在 Anthropic 红队发现的解读表明，智能体权限与监控仍根本未解——行业正以智能体速度重新学习“不可信代码”的安全课。浮现的答案是架构性的而非模型性的：把安全与治理下沉到算力层，隔离执行、中介网络与凭证访问、独立于智能体强制权限。而 Garry Tan 的经历——新模型在三个月前与最强AI合写的代码里挑出一堆bug——说明质量的决定权已转移到验证环节。</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>关键要点：</strong><br><br><strong>1. 安全下沉到算力层:</strong> 不再依赖智能体框架逐层监控，而是隔离执行、中介网络与凭证访问、在算力层强制权限，使即便自研的智能体框架也无法越界。<br><strong>2. 价值向上下游迁移:</strong> 编码不再是限制因素后，团队在“造什么”上投入的人力可能超过整个实现过程；下游的分发、采纳与反馈闭环成为新的吞吐瓶颈。<br><strong>3. 验证成为新的质量闸门:</strong> 模型已在审查上一代模型写的代码，跨代自我审查正从实验变成常规工程实践。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>启示：</strong><br><br><strong>1. 买架构，不只是买模型:</strong> 急于让智能体承担大部分工作的企业，应先假设自身智能体基础设施尚未就绪——前沿实验室与财富500强的差距很大，权限边界比模型选型更关键。<br><strong>2. 围绕非编码工作重构流水线:</strong> 若界定与评审的人力可超过总构建时间，团队结构、需求规格与评审节奏都必须围绕这一倒挂重建，而非围绕迭代速度。<br><strong>3. 更少但边界更清晰的智能体:</strong> Peter Steinberger 对34个个人智能体的质疑揭示了真实成本曲线：多智能体互发消息会虚增用量而产出不成比例。应收敛到单仓库与团队级智能体。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>总结：</strong>稀缺资源不再是代码，而是判断该造什么的能力，以及让智能体在可控边界内干活的基础设施。赢家会在竞争压力迫使智能体进入生产之前，提前投资算力层的治理与验证闭环。</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td class="email-footer email-content" style="padding:16px; text-align:left; border-top:1px solid #e5e7eb;">
+<p class="email-footer-text" style="margin:0; color:#9ca3af; font-size:13px;">共7条高价值洞察</p>
+</td>
+</tr>
+
+</tbody></table>
+<!--[if mso]></td></tr></table><![endif]-->]]></content:encoded>
+    </item>
     <item>
       <title>每日AI洞察 | 2026-12-23</title>
       <link>https://cherrylin000.github.io/AI-news/docs/archive/2026-12-23.html</link>
@@ -5725,95 +5828,6 @@
 <tr>
 <td class="email-footer email-content" style="padding:16px; text-align:left; border-top:1px solid #e5e7eb;">
 <p class="email-footer-text" style="margin:0; color:#9ca3af; font-size:13px;">共6条高价值洞察</p>
-</td>
-</tr>
-
-</tbody></table>
-<!--[if mso]></td></tr></table><![endif]-->]]></content:encoded>
-    </item>
-    <item>
-      <title>每日AI洞察 | 2026-10-21</title>
-      <link>https://cherrylin000.github.io/AI-news/docs/archive/2026-10-21.html</link>
-      <guid isPermaLink="true">https://cherrylin000.github.io/AI-news/docs/archive/2026-10-21.html</guid>
-      <pubDate>Wed, 21 Oct 2026 00:39:52 GMT</pubDate>
-      <description><![CDATA[<p>2026-10-21 | 智能体栈走向成熟：专注、耐久与领域深度<br><br>Agent Stack Matures: Focus, Durability, Domain Depth<br><br>今日信号显示智能体栈正在成熟：运营者需要专注，基础设施要能承受模型不稳定，随着工具使用和长任务能力增强，领域专业化正在上升。持久智能体正进入公司工作流。<br><br>---<br><br>• Thariq: 多数人用智能体多任务时应当慢下来……你的P0是什么？若全神贯注会怎样？<br>• Guillermo Rauch: 我们开源了极快的HTML artifact构建器，由libfx驱动，让智能体更耐久，可应对服务器崩溃、LLM不稳定和函数限制，且免费开源。<br>• Aaron Levie: 模型越强，按领域差异化的能力反而上升；工具型智能体、长任务与智能体协同会让系统专业化程度更高。<br>• Garry Tan: 多智能体像群聊一样协作似乎不可避免，Wabi已经做出来了。</p><p><a href="https://cherrylin000.github.io/AI-news/docs/archive/2026-10-21.html">归档链接</a></p>]]></description>
-      <content:encoded><![CDATA[<!--[if mso]><table width="720" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
-<table class="email-container" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#ffffff" role="presentation" style="width:100%; max-width:720px; margin:0 auto; text-align:left; box-sizing:border-box;">
-<tbody>
-
-<!-- Header -->
-<tr>
-<td class="email-header email-content" bgcolor="#f8fafc" style="border-bottom:3px solid #6366f1; padding:16px 20px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<h1 class="email-h1" style="margin:0; font-size:24px; color:#111827; line-height:1.35; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">📅 2026-10-21 | 智能体栈走向成熟：专注、耐久与领域深度</h1>
-<p class="email-subtitle" style="margin:6px 0 0 0; color:#6b7280; font-size:15px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Agent Stack Matures: Focus, Durability, Domain Depth</p>
-</td>
-</tr>
-<tr>
-<td class="email-section email-content" style="padding:8px 20px 12px; text-align:left;">
-<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">📱 X / Twitter</h2>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Thariq (Claude Code @ Anthropic)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Most people multi-tasking with agents could benefit from slowing down... what&#039;s your P0? what would it look like if you gave it your full attention?</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">多数人用智能体多任务时应当慢下来……你的P0是什么？若全神贯注会怎样？</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/trq212/status/2112219173288120531" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Guillermo Rauch (CEO @ Vercel)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">We open sourced a *really fast* HTML artifact builder... powered by libfx, making the agent durable... survive server crashes, flaky LLMs, function limits... easy, free, and OSS</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">我们开源了极快的HTML artifact构建器，由libfx驱动，让智能体更耐久，可应对服务器崩溃、LLM不稳定和函数限制，且免费开源。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/rauchg/status/2112247046082363821" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Aaron Levie (CEO @ Box)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">As models get better... ability to differentiate on a domain by domain basis goes up instead of down... agents using tools, tasks that run for hours or days... specialization goes up more.</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">模型越强，按领域差异化的能力反而上升；工具型智能体、长任务与智能体协同会让系统专业化程度更高。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/levie/status/2112404676436222170" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Garry Tan (President &amp; CEO @ Y Combinator)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Multiplayer agents as group chat seems quite inevitable and Wabi&#039;s built it</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">多智能体像群聊一样协作似乎不可避免，Wabi已经做出来了。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/garrytan/status/2112278352514162834" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-</td>
-</tr>
-<tr>
-<td class="email-section-tight email-content" style="padding:0 20px 12px; text-align:left;">
-<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">🎙️ Podcasts</h2>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">AI &amp; I by Every: Why Every Traded Personal Agents for One Company Agent</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">The hot thing right now is dots. They&#039;re persistent agents from OpenAI... a persistent proactive agent was obviously the future... about 30 people... use cases... school emails... access requests... noise filtering.</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">当下热门是OpenAI的持久智能体dots；Every约30人已采用，用于学校邮件、Slack权限请求、移动端工作和信息降噪。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-</td>
-</tr>
-<tr>
-<td class="email-section-tight email-content" style="padding:0 20px 20px; text-align:left;">
-<h2 class="email-h2-hot" style="margin:0 0 16px 0; font-size:18px; color:#dc2626; text-align:left;">🔥 Today's Top Takeaway</h2>
-<table class="email-takeaway-wrap" width="100%" cellpadding="16" cellspacing="0" bgcolor="#fef2f2" style="border:2px solid #dc2626; border-radius:8px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-takeaway-title" style="margin:0; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">From Agent Demos to Durable, Focused, Domain-Specific Systems</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Today&#039;s feed points to a maturing agent stack: operators need focus, infrastructure must survive flaky models, and domain specialization is rising as models gain tool use and long-running tasks. Persistent agents are entering company workflows.</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Key Points:</strong><br><br><strong>1. Focus Beats Agent Multitasking:</strong> Thariq argues most agent multi-taskers should slow down and define their P0 before giving it full attention.<br><strong>2. Durability Is the New Plumbing:</strong> Rauch open sourced a fast HTML artifact builder and libfx so agents survive crashes, flaky LLMs, and function limits.<br><strong>3. Specialization Goes Up, Not Down:</strong> Levie says better models make domain-specific differentiation more valuable as agents handle tools, long tasks, swarms, and routing.<br><strong>4. Persistent Agents Enter Company Workflows:</strong> Every&#039;s dots use cases include school emails, Slack access requests, mobile video edits, and noise filtering.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Implications:</strong><br><br><strong>1. Build for Reliability:</strong> Agent products need durable execution, retries, and graceful handling of model/function failures before scale.<br><strong>2. Pick Domain Workflows with Change Management:</strong> The defensible layer is domain data, routing, and workflow redesign, not a thin chat wrapper.<br><strong>3. Design Persistent, Multiplayer UX:</strong> Proactive agents and group-chat-style collaboration will shape how teams delegate and coordinate work.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Bottom line:</strong> The agent race is shifting from model demos to focused workflows, durable infrastructure, and domain depth.</td></tr></tbody></table>
-<p class="email-takeaway-title" style="margin-top:14px; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">从智能体演示到耐久、专注、领域专用系统</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">今日信号显示智能体栈正在成熟：运营者需要专注，基础设施要能承受模型不稳定，随着工具使用和长任务能力增强，领域专业化正在上升。持久智能体正进入公司工作流。</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>关键要点：</strong><br><br><strong>1. 专注胜过智能体多任务:</strong> Thariq认为多数智能体多任务者应先慢下来，明确P0，再全神贯注。<br><strong>2. 耐久性成为新底层管道:</strong> Rauch开源快速HTML artifact构建器和libfx，让智能体扛住崩溃、LLM不稳定和函数限制。<br><strong>3. 专业化上升而非下降:</strong> Levie认为模型越强，领域差异化越有价值，因智能体要处理工具、长任务、集群和路由。<br><strong>4. 持久智能体进入公司工作流:</strong> Every的dots用于学校邮件、Slack权限请求、移动端视频修改和信息降噪。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>启示：</strong><br><br><strong>1. 优先构建可靠性:</strong> 智能体产品规模化前需要耐久执行、重试和对模型/函数故障的优雅处理。<br><strong>2. 选择需变革管理的领域工作流:</strong> 护城河在领域数据、路由和工作流重构，而非薄薄一层聊天包装。<br><strong>3. 设计持久、多人协作体验:</strong> 主动型智能体和群聊式协作将重塑团队委派与协调方式。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>总结：</strong>智能体竞争正从模型演示转向专注工作流、耐久基础设施和领域深度。</td></tr></tbody></table>
-</td></tr></tbody></table>
-</td>
-</tr>
-<tr>
-<td class="email-footer email-content" style="padding:16px; text-align:left; border-top:1px solid #e5e7eb;">
-<p class="email-footer-text" style="margin:0; color:#9ca3af; font-size:13px;">共5条高价值洞察</p>
 </td>
 </tr>
 
