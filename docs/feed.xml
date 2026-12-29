@@ -5,8 +5,97 @@
     <link>https://cherrylin000.github.io/AI-news/</link>
     <description>每日 AI Builder 洞察摘要（中英双语）</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:12:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:14:29 GMT</lastBuildDate>
     <atom:link href="https://cherrylin000.github.io/AI-news/docs/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>每日AI洞察 | 2026-12-29</title>
+      <link>https://cherrylin000.github.io/AI-news/docs/archive/2026-12-29.html</link>
+      <guid isPermaLink="true">https://cherrylin000.github.io/AI-news/docs/archive/2026-12-29.html</guid>
+      <pubDate>Tue, 29 Dec 2026 04:14:29 GMT</pubDate>
+      <description><![CDATA[<p>2026-12-29 | Agent苦涩教训：脚手架可抛弃，算力供给正在多元化<br><br>The Agent Bitter Lesson: Scaffolding Is Disposable, Compute Is Diversifying<br><br>今日两大主线：一是模型能力跃迁让Agent脚手架以3-6个月为周期失效，团队必须为可抛弃设计架构；二是英伟达将算力向长尾分配，催生大批小型新型云厂商，同时前沿实验室正酝酿新一轮重磅发布。<br><br>---<br><br>• Aaron Levie: Agent苦涩教训真实存在：Agent脚手架半衰期前所未有地短，架构每3-6个月就会发生根本性变化，切勿对旧设计抱有情感。<br>• Thibault Sottiaux: 美西时间下午4点按下了一个按钮，世界将在10-15分钟后察觉——OpenAI新一轮重磅发布的典型预告。<br>• Swyx: HN单机架构十年未变，如今每天承载7000万次来自人类与Agent的访问，仍是FreeBSD+8线程老Xeon。<br>• Guillermo Rauch: Vercel 2027年产品线令人垂涎：既有用户期盼已久的功能，也有意想不到的惊喜。</p><p><a href="https://cherrylin000.github.io/AI-news/docs/archive/2026-12-29.html">归档链接</a></p>]]></description>
+      <content:encoded><![CDATA[<!--[if mso]><table width="720" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+<table class="email-container" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#ffffff" role="presentation" style="width:100%; max-width:720px; margin:0 auto; text-align:left; box-sizing:border-box;">
+<tbody>
+
+<!-- Header -->
+<tr>
+<td class="email-header email-content" bgcolor="#f8fafc" style="border-bottom:3px solid #6366f1; padding:16px 20px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<h1 class="email-h1" style="margin:0; font-size:24px; color:#111827; line-height:1.35; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">📅 2026-12-29 | Agent苦涩教训：脚手架可抛弃，算力供给正在多元化</h1>
+<p class="email-subtitle" style="margin:6px 0 0 0; color:#6b7280; font-size:15px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">The Agent Bitter Lesson: Scaffolding Is Disposable, Compute Is Diversifying</p>
+</td>
+</tr>
+<tr>
+<td class="email-section email-content" style="padding:8px 20px 12px; text-align:left;">
+<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">📱 X / Twitter</h2>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Aaron Levie (CEO, Box)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">The agent bitter lesson is real: the half-life on agent scaffolding is unlike anything in tech. Architectures change fundamentally every 3-6 months.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Agent苦涩教训真实存在：Agent脚手架半衰期前所未有地短，架构每3-6个月就会发生根本性变化，切勿对旧设计抱有情感。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/levie/status/2137398295471509893" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Thibault Sottiaux (Codex &amp; ChatGPT, OpenAI)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">美西时间下午4点按下了一个按钮，世界将在10-15分钟后察觉——OpenAI新一轮重磅发布的典型预告。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/thsottiaux/status/2137338978378641753" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Swyx (AI Engineer / smol.ai / Cognition)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">HN&#039;s single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">HN单机架构十年未变，如今每天承载7000万次来自人类与Agent的访问，仍是FreeBSD+8线程老Xeon。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/swyx/status/2137315027711643712" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Guillermo Rauch (CEO, Vercel)</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Vercel&#039;s 2027 product lineup is mouth-watering. Some things you&#039;ve been longing for, some that will surprise you.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Vercel 2027年产品线令人垂涎：既有用户期盼已久的功能，也有意想不到的惊喜。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/rauchg/status/2137429404385182045" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td class="email-section-tight email-content" style="padding:0 20px 12px; text-align:left;">
+<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">🎙️ Podcasts</h2>
+<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Unsupervised Learning (Redpoint AI): Ep 100: The State of Compute With Sail CEO Neil Movva</h3>
+<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">NVIDIA wants a healthy, diverse ecosystem - maybe only half of the compute goes to large concentrated players, and that&#039;s why all these small neo clouds are popping up.</p>
+<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">英伟达希望生态健康多元：可能只有一半算力流向大型集中买家，这正是众多只拥有少量芯片的小型新型云厂商得以兴起的原因。</p>
+<p style="margin:0; text-align:left;"><a class="email-link" href="https://www.youtube.com/@RedpointAI" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
+</td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td class="email-section-tight email-content" style="padding:0 20px 20px; text-align:left;">
+<h2 class="email-h2-hot" style="margin:0 0 16px 0; font-size:18px; color:#dc2626; text-align:left;">🔥 Today's Top Takeaway</h2>
+<table class="email-takeaway-wrap" width="100%" cellpadding="16" cellspacing="0" bgcolor="#fef2f2" style="border:2px solid #dc2626; border-radius:8px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
+<p class="email-takeaway-title" style="margin:0; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Agent Stack Half-Life Is Collapsing While Compute Spreads to the Long Tail</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Two forces dominate today: model capability gains are obsoleting agent scaffolding at a 3-6 month cadence, so teams must design for disposability; meanwhile NVIDIA&#039;s long-tail compute allocation is enabling a wave of small neo-clouds, while frontier labs gear up for another major release cycle.</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Key Points:</strong><br><br><strong>1. Scaffolding has a 3-6 month half-life:</strong> Agent teams should stop constraining models and instead expand what agents can safely do; drop old components the moment a model makes them unnecessary.<br><strong>2. Compute is diversifying to the long tail:</strong> NVIDIA deliberately allocates roughly half of supply away from hyperscalers to sustain a diverse buyer ecosystem, fueling many small neo-clouds.<br><strong>3. Boring single-box infra still wins:</strong> Hacker News serves 70M daily visits from humans and agents on a decade-old single-box FreeBSD setup - uptime beats novelty.<br><strong>4. Frontier release cadence is intensifying:</strong> OpenAI&#039;s cryptic &#039;something was pressed&#039; teaser and Vercel&#039;s 2027 roadmap point to a dense shipping cycle ahead.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Implications:</strong><br><br><strong>1. Architect for deletion, not durability:</strong> Treat every agent component as a temporary probe into model capability. Invest in measurement and evals so you can cut fast without losing reliability.<br><strong>2. Capacity strategy is now a portfolio play:</strong> Neo-clouds and diversified compute supply reduce lock-in; buyers should price in multi-vendor capacity and treat compute access as a strategic hedge.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Bottom line:</strong> Stop defending your agent scaffolding and start measuring how fast you can replace it - the winners will be the teams that treat models as the product and everything else as disposable glue, built on infrastructure boring enough to survive the churn.</td></tr></tbody></table>
+<p class="email-takeaway-title" style="margin-top:14px; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Agent技术栈半衰期骤缩，算力向长尾扩散</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">今日两大主线：一是模型能力跃迁让Agent脚手架以3-6个月为周期失效，团队必须为可抛弃设计架构；二是英伟达将算力向长尾分配，催生大批小型新型云厂商，同时前沿实验室正酝酿新一轮重磅发布。</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>关键要点：</strong><br><br><strong>1. 脚手架半衰期缩至3-6个月:</strong> Agent团队应从“约束模型”转向“扩展Agent可安全执行的范围”，一旦模型使旧组件失效就立刻弃用。<br><strong>2. 算力向长尾扩散:</strong> 英伟达有意把约一半供给投向大型超算以外的买家，维持多元生态，催生大量小型新型云厂商。<br><strong>3. 朴素的单机架构依然制胜:</strong> Hacker News靠十年未变的单机FreeBSD架构，每天服务7000万次来自人类与Agent的访问——稳定性优先于炫技。<br><strong>4. 前沿发布节奏持续加速:</strong> OpenAI“按钮已按下”的神秘预告与Vercel 2027产品路线图，都指向未来高密度的交付周期。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>启示：</strong><br><br><strong>1. 为“可删除”而架构，而非为“耐久”:</strong> 把每个Agent组件视作探测模型能力的临时装置，重投评估与度量体系，才能在快速砍掉旧模块时守住可靠性。<br><strong>2. 算力策略已成为组合投资:</strong> 新型云与多元算力供给降低了被锁定风险；买家应把多供应商容量纳入定价，将算力获取视为战略对冲。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
+<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>总结：</strong>不要再为Agent脚手架辩护，而要衡量替换它的速度——赢家是那些把模型当作产品、把其余一切当作可抛弃胶水的团队，并建立在朴素到足以穿越代际更迭的基础设施之上。</td></tr></tbody></table>
+</td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td class="email-footer email-content" style="padding:16px; text-align:left; border-top:1px solid #e5e7eb;">
+<p class="email-footer-text" style="margin:0; color:#9ca3af; font-size:13px;">共5条高价值洞察</p>
+</td>
+</tr>
+
+</tbody></table>
+<!--[if mso]></td></tr></table><![endif]-->]]></content:encoded>
+    </item>
     <item>
       <title>每日AI洞察 | 2026-12-28</title>
       <link>https://cherrylin000.github.io/AI-news/docs/archive/2026-12-28.html</link>
@@ -5745,95 +5834,6 @@
 <tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>关键要点：</strong><br><br><strong>1. 安全走向智能体化:</strong> Levie与Brockman均认为，碎片化且复杂的安全面需先现代化，智能体集群才能发挥作用；安全支出应超过软件支出。<br><strong>2. 内容工作流可复刻:</strong> Claude加HyperFrames可上传参考片段并描述风格变化，把短视频风格复刻压缩到几分钟。<br><strong>3. 日更迭代可复利:</strong> Zara Zhang认为日更视频系统胜过一次大发布；Nan Yu警告等到数据或UXR显现时，声誉损害已造成。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
 <tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>启示：</strong><br><br><strong>1. 先现代化数据:</strong> 企业需先解决数据碎片化与权限过宽，智能体才能可靠评估与防御风险。<br><strong>2. 构建可重复系统:</strong> 团队应投资日更内容与产品反馈循环，而非押注一次发布或滞后研究信号。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
 <tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>总结：</strong>胜出模式是面向智能体的基础设施，加上可复利的日更执行。</td></tr></tbody></table>
-</td></tr></tbody></table>
-</td>
-</tr>
-<tr>
-<td class="email-footer email-content" style="padding:16px; text-align:left; border-top:1px solid #e5e7eb;">
-<p class="email-footer-text" style="margin:0; color:#9ca3af; font-size:13px;">共5条高价值洞察</p>
-</td>
-</tr>
-
-</tbody></table>
-<!--[if mso]></td></tr></table><![endif]-->]]></content:encoded>
-    </item>
-    <item>
-      <title>每日AI洞察 | 2026-10-26</title>
-      <link>https://cherrylin000.github.io/AI-news/docs/archive/2026-10-26.html</link>
-      <guid isPermaLink="true">https://cherrylin000.github.io/AI-news/docs/archive/2026-10-26.html</guid>
-      <pubDate>Mon, 26 Oct 2026 00:26:29 GMT</pubDate>
-      <description><![CDATA[<p>2026-10-26 | AI的真正瓶颈：引导力、成本与人类连接<br><br>AI&#039;s Real Bottleneck: Guidance, Cost, and Human Connection<br><br>今日信号不在于更大的模型，而在于构建者如何引导模型、为智能定价，并守住学习与协作中人的部分。<br><br>---<br><br>• Guillermo Rauch: 有时你会过度引导AI，有时又引导不足；如何管理这种超能力，是我最看重的第0项技能。<br>• Ryo Lu: 我担心我们正在让逃避这种开始变得更容易……有时这种便利有帮助，但若一直选择它，友谊又从何开始？<br>• Guillermo Rauch: 我意外地喜欢模型们的工程词汇：门控、证据、元凶、持久、溯源、契约……我在想，为了高效产出，*最小可行英语*究竟是什么。简化技术英语约有900个核准词，我猜我们需要更少。<br>• Swyx: 我们正在为新的@latentspacepod编辑团队招聘作者、审稿人和记者……我会把这版内容放进每位新员工的欢迎包。</p><p><a href="https://cherrylin000.github.io/AI-news/docs/archive/2026-10-26.html">归档链接</a></p>]]></description>
-      <content:encoded><![CDATA[<!--[if mso]><table width="720" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
-<table class="email-container" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#ffffff" role="presentation" style="width:100%; max-width:720px; margin:0 auto; text-align:left; box-sizing:border-box;">
-<tbody>
-
-<!-- Header -->
-<tr>
-<td class="email-header email-content" bgcolor="#f8fafc" style="border-bottom:3px solid #6366f1; padding:16px 20px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<h1 class="email-h1" style="margin:0; font-size:24px; color:#111827; line-height:1.35; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">📅 2026-10-26 | AI的真正瓶颈：引导力、成本与人类连接</h1>
-<p class="email-subtitle" style="margin:6px 0 0 0; color:#6b7280; font-size:15px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">AI&#039;s Real Bottleneck: Guidance, Cost, and Human Connection</p>
-</td>
-</tr>
-<tr>
-<td class="email-section email-content" style="padding:8px 20px 12px; text-align:left;">
-<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">📱 X / Twitter</h2>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Guillermo Rauch (CEO @ Vercel)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">There’ll be times where you over-guide the AI... There’ll be times where you under-guide the AI... How well you manage this superpower is the #0 skill I look for.</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">有时你会过度引导AI，有时又引导不足；如何管理这种超能力，是我最看重的第0项技能。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/rauchg/status/2114085432749347086" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Ryo Lu (Designer @ Cursor, Notion, Stripe)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">i worry we are making it easier to avoid that beginning. ... sometimes that ease helps. but if we keep choosing it, where do the friendships begin?</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">我担心我们正在让逃避这种开始变得更容易……有时这种便利有帮助，但若一直选择它，友谊又从何开始？</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/ryolu_/status/2114187405251219954" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Guillermo Rauch (CEO @ Vercel)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">I oddly love the models&#039; engineering vernacular: gate, evidence, culprit, durable, provenance, contract… ... I wonder what the *minimum viable English* in fact is to be productive. ASD-STE100 Simplified Technical English contains ~900 approved words. I suspect we need far fewer.</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">我意外地喜欢模型们的工程词汇：门控、证据、元凶、持久、溯源、契约……我在想，为了高效产出，*最小可行英语*究竟是什么。简化技术英语约有900个核准词，我猜我们需要更少。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/rauchg/status/2114164830403989880" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Swyx (Founder, smol.ai; Latent Space)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">we are hiring writers, reviewers and reporters for the new @latentspacepod editorial team ... and i’m gonna put a version of this in the welcome package for everyone we hire</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">我们正在为新的@latentspacepod编辑团队招聘作者、审稿人和记者……我会把这版内容放进每位新员工的欢迎包。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://x.com/swyx/status/2114145315196711194" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-</td>
-</tr>
-<tr>
-<td class="email-section-tight email-content" style="padding:0 20px 12px; text-align:left;">
-<h2 class="email-h2" style="margin:0 0 16px 0; font-size:17px; color:#6366f1; text-align:left; padding-left:14px; border-left:4px solid #6366f1;">🎙️ Podcasts</h2>
-<h3 class="email-h3" style="margin:20px 0 12px 0; font-size:16px; color:#111827; text-align:left; line-height:1.45; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">The MAD Podcast with Matt Turck: Jev: The AI That Makes Decisions, Not Text - and Why It Changes Everything (Diogo Almeida)</h3>
-<table class="email-item" width="100%" cellpadding="0" cellspacing="0" role="presentation" style="width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td class="email-item-body" style="padding:0 0 20px 0; border-bottom:1px solid #e5e7eb; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-text" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">We push the boundaries of intelligence per second, but I think the future is going to be intelligence per dollar primarily... the idea that intelligence per dollar has dropped to orders of magnitude is what will make the Jevolution unstoppable.</p>
-<p class="email-text email-text-last" style="margin:0 0 14px 0; color:#333333; font-size:15px; line-height:1.75; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">我们不断突破每秒智能的边界，但我认为未来主要看每美元智能……每美元智能提升数个数量级，将让Jev革命不可阻挡。</p>
-<p style="margin:0; text-align:left;"><a class="email-link" href="https://www.youtube.com/@DataDrivenNYC/videos" style="color:#6366f1; text-decoration:none; font-size:14px;">🔗 原文链接</a></p>
-</td></tr></tbody></table>
-</td>
-</tr>
-<tr>
-<td class="email-section-tight email-content" style="padding:0 20px 20px; text-align:left;">
-<h2 class="email-h2-hot" style="margin:0 0 16px 0; font-size:18px; color:#dc2626; text-align:left;">🔥 Today's Top Takeaway</h2>
-<table class="email-takeaway-wrap" width="100%" cellpadding="16" cellspacing="0" bgcolor="#fef2f2" style="border:2px solid #dc2626; border-radius:8px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">
-<p class="email-takeaway-title" style="margin:0; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">From Model Capability to Guidance and Intelligence Economics</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">Today&#039;s signal is less about bigger models than about how builders steer them, price intelligence, and protect the human parts of learning and collaboration.</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Key Points:</strong><br><br><strong>1. Guidance is the #0 skill:</strong> Rauch says over- and under-guiding AI are both failure modes; managing that balance is the top skill.<br><strong>2. Intelligence per dollar:</strong> Jev&#039;s Diogo Almeida argues cost, not raw intelligence per second, will make AI ubiquitous and unlock new apps.<br><strong>3. Human struggle as moat:</strong> Ryo Lu warns that frictionless agents may reduce the shared struggle that builds taste, judgment, and friendships.<br><strong>4. Engineering language matters:</strong> Rauch sees model vernacular as debugging/audit language and asks whether productive English can be far smaller than 900 words.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Implications:</strong><br><br><strong>1. For builders:</strong> Optimize for steering loops, evals, and cost per outcome—not just model IQ.<br><strong>2. For product teams:</strong> Design AI to create more reasons to engage with the world and other people, not fewer.<br><strong>3. For AI media:</strong> Editorial teams around AI are maturing; expect more reporting and review layers as the field commercializes.<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>Bottom line:</strong> The winning AI products will pair powerful models with better human guidance, lower cost per useful decision, and deliberate space for human connection.</td></tr></tbody></table>
-<p class="email-takeaway-title" style="margin-top:14px; font-weight:600; color:#991b1b; font-size:17px; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">从模型能力转向引导力与智能经济学</p><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:0; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;">今日信号不在于更大的模型，而在于构建者如何引导模型、为智能定价，并守住学习与协作中人的部分。</td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>关键要点：</strong><br><br><strong>1. 引导力是第0项技能:</strong> Rauch认为过度引导与引导不足都是失败模式；管理这一平衡是最重要的技能。<br><strong>2. 每美元智能:</strong> Jev的Diogo Almeida认为，成本而非每秒原始智能，将让AI普及并解锁新应用。<br><strong>3. 人类挣扎是护城河:</strong> Ryo Lu警告，无摩擦的代理可能减少共同挣扎，而后者塑造品味、判断力与友谊。<br><strong>4. 工程语言很重要:</strong> Rauch将模型词汇视为调试/审计语言，并追问高效英语是否远少于900词。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>启示：</strong><br><br><strong>1. 对构建者:</strong> 优化引导闭环、评估与单次结果成本，而不只是模型智商。<br><strong>2. 对产品团队:</strong> 设计AI时，应创造更多进入世界和接触他人的理由，而非更少。<br><strong>3. 对AI媒体:</strong> AI编辑团队正在成熟；随着领域商业化，将出现更多报道与审阅层。<br></td></tr></tbody></table><table class="email-takeaway-block" width="100%" cellpadding="8" cellspacing="0" bgcolor="#fee2e2" style="margin-top:10px; border-radius:4px; width:100%; max-width:100%; box-sizing:border-box;">
-<tbody><tr><td style="color:#333333; font-size:14px; line-height:1.7; text-align:left; word-wrap:break-word; overflow-wrap:break-word; word-break:break-word; max-width:100%; box-sizing:border-box;"><strong>总结：</strong>胜出的AI产品将把强大模型与更好的人类引导、更低的单次有效���策成本，以及刻意保留的人际连接空间结合起来。</td></tr></tbody></table>
 </td></tr></tbody></table>
 </td>
 </tr>
